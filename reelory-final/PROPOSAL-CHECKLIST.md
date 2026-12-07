@@ -1,0 +1,23 @@
+# Reelory — Proposal Feature Checklist
+
+- [x] Movie and TV search (TMDB API calls)
+- [x] Real title, poster, description, genre, release date, TMDB rating (when the API supplies them)
+- [x] U.S. streaming services (TMDB / JustWatch)
+- [x] Arrival/departure information only when available (TMDB does not supply dependable dates)
+- [x] Add a title to Firestore
+- [x] View a person's saved list from Firestore
+- [x] Update watch status, rating, notes, season, episode in Firestore
+- [x] Delete a title from Firestore
+- [x] Want to Watch / Watching / Watched
+- [x] Watched History
+- [x] Email/password login, guest sign-in, logout
+- [x] Back buttons on subpages
+- [x] Phone, tablet, and desktop CSS layouts
+- [x] Dark navy and gold styling
+- [x] Vite, HTML, CSS, JavaScript, JSON, Firebase, and TMDB
+- [x] README with project explanation and deployment guide
+- [ ] Connect your own Firebase project and enable providers
+- [ ] Enter your own TMDB API key in .env
+- [ ] Deploy to Firebase Hosting and Firestore rules
+- [ ] Check live CRUD and live API responses
+- [ ] Push code to GitHub and put the real hosting link in README
